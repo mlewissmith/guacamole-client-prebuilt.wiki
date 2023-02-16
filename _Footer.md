@@ -1,1 +1,0 @@
-* [Releases](https://github.com/mlewissmith/guacamole-client-prebuilt/releases)
