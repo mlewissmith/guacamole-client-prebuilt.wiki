@@ -53,8 +53,8 @@ Built jarfiles will be dropped into topdir
 
 ### Tag
 Once built, tag (annotated) the commit using the naming convention `{UPSTREAM_TAG}[+LOCAL_TAG]`
-and with the tag message describing the upstream release.  
-`git sm foreach --quiet 'echo "$sm_path @ $(git describe --long)"'` can help here.
+and with the tag message describing the upstream release.  `git sm foreach --quiet 'echo "$sm_path @ $(git describe --long)"'` 
+can help here.
 
 Push the tag to github.
 
