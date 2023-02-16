@@ -22,6 +22,10 @@ Recommend setting config option `submodule.recurse true` for this repository:
 
     $ git config submodule.recurse true
 
+The `guacamole-client` submodule is read-only.  Recommend also adding upstream remote for development:
+
+    $ cd guacamole-client
+    $ git remote add --tags apache https://github.com/apache/guacamole-client.git
 
 ## COMPILING
 
