@@ -51,8 +51,17 @@ Built jarfiles will be dropped into topdir
 
 ## PUBLISHING
 
+### Tag
 Once built, tag (annotated) the commit using the naming convention
 
-    (UPSTREAM_TAG)[+LOCALTAG]
+    {UPSTREAM_TAG}[+LOCAL_TAG]
 
-and with the tag message describing the upstream release
+and with the tag message describing the upstream release.
+
+Push the tag to github.
+
+### Release
+
+Within github, create release from tag.  Upload jarfile assets.
+
+
