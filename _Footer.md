@@ -1,1 +1,1 @@
-https://github.com/mlewissmith/guacamole-client-prebuilt/releases
+* [Releases](https://github.com/mlewissmith/guacamole-client-prebuilt/releases)
